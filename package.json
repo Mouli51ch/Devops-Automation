@@ -1,0 +1,15 @@
+{
+  "name": "mcp-hub-openclaw-agent",
+  "version": "1.0.0",
+  "description": "OpenClaw AI agent workspace for the MCP Hub job runner. Includes Telegram bot dispatcher and MCP skill scripts.",
+  "main": "telegram-bot.js",
+  "scripts": {
+    "start": "node telegram-bot.js"
+  },
+  "keywords": ["mcp", "openclaw", "telegram", "devops", "job-runner"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}
