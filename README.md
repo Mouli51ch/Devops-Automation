@@ -28,7 +28,7 @@ Redis Queue  ->  devops-agent worker  ->  MongoDB log storage
 |---|---|---|
 | `skills/triggerNetworkTest.js` | "network diagnostic" | Runs ping and curl checks |
 | `skills/triggerSystemCheck.js` | "system check" | Runs uname, df, free |
-| `skills/triggerJob.js` | custom job | Generic job with user-specified safe commands |
+| `skills/triggerLoginCheck.js` | "who is logged in" | Runs whoami, date, uptime |
 | `skills/statusReport.js` | "job status" | Returns counts of all jobs by status |
 | `skills/analyzeError.js` | "analyze error" | Fetches logs of the most recent failed job |
 

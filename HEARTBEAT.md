@@ -12,6 +12,10 @@ Call `trigger-system-check` when the user asks for a system info, health check, 
 - No arguments needed.
 - Example: `await skill('skills/triggerSystemCheck.js')`
 
+Call `trigger-login-check` when the user asks who is logged in or what time it is.
+- No arguments needed.
+- Example: `await skill('skills/triggerLoginCheck.js')`
+
 Call `status-report` when the user asks for status, job counts, or what is running.
 - No arguments needed.
 - Example: `await skill('skills/statusReport.js')`

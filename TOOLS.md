@@ -15,6 +15,11 @@ The backend runs at `http://devops-api:3000` inside Docker.
 - **When to use:** User says "run a system info job" or "system check".
 - **How to call:** `await skill('skills/triggerSystemCheck.js')`
 
+### trigger-login-check
+- **What it does:** Queues a login and time check job (whoami, date, uptime).
+- **When to use:** User says "who is logged in" or "what time is it".
+- **How to call:** `await skill('skills/triggerLoginCheck.js')`
+
 ### status-report
 - **What it does:** Fetches all jobs and returns counts by status.
 - **When to use:** User asks "status", "what is running".
